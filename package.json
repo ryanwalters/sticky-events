@@ -51,7 +51,7 @@
     "prettier": "3.10.1",
     "rimraf": "6.1.4",
     "rollup": "4.69.1",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "serve": "14.2.8"
   },
   "commitlint": {
